@@ -1,0 +1,1 @@
+# Production rules — first-short\n\n- Preserve the original 2D-card characters in a painted 3D world.\n- Do not alter `kit/` without explicit approval.\n- No animation before the set still is approved.\n- Final delivery requires passing checks or an explicit list of unresolved failures.\n
